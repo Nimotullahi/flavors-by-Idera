@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Idera's Restaurant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"/>
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">Flavors by Idera</div>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#reservation">Reservation</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+
+        </ul>
+      </nav>
+
+      <a href="#reservation" class="reserve-btn">ORDER NOW</a>
+    </header>
+
+    <section class="hero">
+      <img src="./file_000000001df481f4ac98a745a6e1a41f.png" alt="food background" class="hero-bg">
+      <div class="hero-content">
+        <p class="subtitle">FINEST QUALITY & EXPERIENCE</p>
+        <h1>Taste the Difference</h1>
+        <p class="description">
+          Indulged in a curated symphony of flavor, aroma, and premium
+          ingredients crafted for an unforgettable dining experience
+        </p>
+        <div class="hero-buttons">
+          <a href="#menu" class="primary-btn">DISCOVER MENU</a>
+          <a href="#reservation" class="secondary-btn">BOOK TABLE</a>
+        </div>
+      </div>
+    </section>
+
+    <!--Menu Section-->
+    <section class="menu" id="menu">
+      <div class="menu-heading">
+        <p class="menu-subtitle">OUR MENU</p>
+        <h2>Explore Our Delicious Meals</h2>
+        <p class="menu-description">Discover delicious meals freshly prepared to satisfy your cravings and make every moment special</p>
+      </div>
+
+      <div class="menu-container">
+
+        <!--Food Item 1-->
+        <div class="menu-card">
+          <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=700&q=80" alt="Semo and vegetable soup">
+          <div class="menu-card-content">
+            <h3>Semo and Vegetable Soup</h3>
+            <p>A hearty and nutritious soup made with fresh vegetables and traditional ingredients.</p>
+            <div class="menu-bottom">
+              <span class="price">N5,000</span>
+              <a href="#contact" class="menu-btn">Order Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!--Food Item 2-->
+        <div class="menu-card">
+          <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Pizza">
+          <div class="menu-card-content">
+            <h3>Pizza</h3>
+            <p>Freshly baked pizza topped with cheese and delicious ingredients.</p>
+            <div class="menu-bottom">
+              <span class="price">N8,000</span>
+              <a href="#contact" class="menu-btn">Order Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!--Food Item 3-->
+        <div class="menu-card">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80" alt="Burger">
+          <div class="menu-card-content">
+            <h3>Beef Burger</h3>
+            <p>Juicy beef burger served with fresh vegetables and sauce.</p>
+            <div class="menu-bottom">
+              <span class="price">N5,000</span>
+              <a href="#contact" class="menu-btn">Order Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <a href="#menu" class="view-menu-btn">VIEW ALL MENU</a>
+      </div>
+    </section>
+
+
+    <!--About Section-->
+    <section class="about" id="about">
+      <div class="about-image">
+        <img
+          src="./queensland-australia-xzPq2pQxAFk-unsplash.jpg"
+          alt="Beautiful Resturant Dining"
+        />
+      </div>
+      <div class="about-content">
+        <p class="about-subtitle">ABOUT US</p>
+        <h2>Delicious Meals,Delivered to Your Door</h2>
+        <p class="about-intro">
+          Welcome to <strong>Flavors by Idera</strong>, where great meals meet ultimate
+          convenience. We started with a simple mission: to take the stress out
+          of mealtime without compromising on flavor, freshness or quality.
+        </p>
+        <p>
+          Whether you are craving a comforting classic orexploring new
+          flavors, we bring delicious meals straight to your table.
+        </p>
+        <h3>Why Order with us?</h3>
+        <ul class="about-list">
+            <li><strong>Freshness First:</strong>Every meal is prepared with quality ingredients and care.</li>
+            <li><strong>Fast & Reliable:</strong>We make ordering easy and delivery convenient.</li>
+            <li><strong>Something for Everyone:</strong>From comforting favourites to delicious new options, there is something for every taste.</li>
+        </ul>
+        <p class="about-closing">At <strong>Flavor's by Idera</strong>, we believe good food brings people together.Let us handle the meal while you enjoy the moments that matter.</p>
+        <a href="#menu" class="about-btn">ORDER NOW</a>
+      </div>
+    </section>
+
+    <!--Reservation Section-->
+    <section class="reservation" id="reservation">
+      <div class="reservation-heading">
+        <p class="reservation-subtitle">ORDER & ENJOY</p>
+        <h2>Place Your Order</h2>
+        <p>Let us prepare something delicious for you. fill in your details below to get started.</p>
+      </div>
+
+      <form action="" class="reservation-form">
+        <div class="form-group">
+          <label for="fullname">Full Name</label>
+          <input type="text" id="fullname" placeholder="Enter your full name">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="Enter your email">
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" placeholder="Enter your phone number">
+        </div>
+
+        <div class="form-group">
+          <label for="food">Food Item</label>
+          <input type="text" id="food" placeholder="What would you like to order?">
+        </div>
+
+        <div class="form-group">
+          <label for="quantity">Quantity</label>
+          <input type="number" id="quantity" min="1" placeholder="Enter quantity">
+        </div>
+
+        <div class="form-group">
+          <label for="address">Delivery Address</label>
+          <textarea name="" id="address" rows="4" placeholder="Enter your delivery address"></textarea>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="message">Additional Request</label>
+          <textarea name="" id="message" rows="4" placeholder="Any additional request"></textarea>
+        </div>
+
+        <button type="submit" class="reservation-btn">SUBMIT ORDER</button>
+      </form>
+    </section>
+
+    <!--Testimonials Section-->
+    <section class="testimonials" id="testimonials">
+      <div class="testimonials-heading">
+        <p class="testimonials-subtitle">CUSTOMER REVIEWS</p>
+        <h2>What Our Customers Say</h2>
+        <p>We love hearing from our customers. Here's what they think about our meals and service.</p>
+      </div>
+
+      <div class="testimonial-container">
+        <div class="testimonial-card">
+          <div class="stars">&#9733&#9733&#9733&#9733&#9733</div>
+          <p class="review">"The food was delicious and arrived fresh. I really enjoyed the taste and the service. I will definitely order again!"</p>
+          <h3>Sarah A.</h3>
+          <span>Happy Customer</span>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">&#9733&#9733&#9733&#9733&#9733</div>
+          <p class="review">"I love the quality of the meals. Everything was well prepared and packaged. Such a wonderful experience!"</p>
+          <h3>Micheal O.</h3>
+          <span>Happy Customer</span>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">&#9733&#9733&#9733&#9733&#9733</div>
+          <p class="review">"Ordering was easy and the food tasted amazing. The delivery was convenient too. Highly recommended!"</p>
+          <h3>Grace T.</h3>
+          <span>Happy Customer</span>
+        </div>
+      </div>
+    </section>
+
+    <!--Contact Section-->
+    <section class="contact" id="contact">
+      <div class="contact-heading">
+        <p class="contact-subtitle">GET IN TOUCH</p>
+        <h2>Contact Us</h2>
+        <p>Have a question or need help with your order? We would love to hear from you.</p>
+      </div>
+
+      <div class="contact-container">
+        <div class="contact-info">
+          <div class="contact-item">
+            <h3>Phone</h3>
+            <p>+234 916 495 0779</p>
+          </div>
+
+          <div class="contact-item">
+            <h3>Email</h3>
+            <p>nimotullahianifowose@gmail.com</p>
+          </div>
+
+          <div class="contact-item">
+            <h3>Our Service</h3>
+            <p>Fresh meals delivered to your doorstep.</p>
+          </div>
+
+          <div class="contact-item">
+            <h3>Opening Hours</h3>
+            <p>Monday - Saturday</p>
+            <p>9:00 AM - 8:00 PM</p>
+          </div>
+        </div>
+
+        <form action="" class="contact-form">
+          <div class="contact-form-group">
+            <label for="contact-name">Full Name</label>
+            <input type="text" id="contact-name" placeholder="Your name">
+          </div>
+          <div class="contact-form-group">
+            <label for="contact-email">Email Address</label>
+            <input type="email" id="contact-email" placeholder="Your email">
+          </div>
+          <div class="contact-form-group">
+            <label for="contact-subject">Subject</label>
+            <input type="text" id="contact-subject" placeholder="Subject of your message">
+          </div>
+          <div class="contact-form-group">
+            <label for="contact-message">Message</label>
+            <textarea name="" id="contact-message" rows="5" placeholder="Write your message here"></textarea>
+          </div>
+          <button type="submit" class="contact-btn">SEND MESSAGE</button>
+        </form>
+      </div>
+    </section>
+
+    <!--Footer-->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-about">
+          <h2>Flavors <span>by Idera</span></h2>
+          <p>Bringing delicious meals to ypur doorstep. fresh, tasty and made with love.</p>
+        </div>
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#reservation">Order Now</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-social">
+          <h3>Follow Us</h3>
+          <p>Stay connected with us.</p>
+          <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">Tiktok</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Flavors by Idera.All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
